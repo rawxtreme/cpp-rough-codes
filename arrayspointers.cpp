@@ -24,6 +24,8 @@ int main() {
     }
     int* w = marks;
     cout << "The value of marks[0] is " << *w << endl;
-    cout << "The value of marks[1] is " << *(w + 1) << endl;
+    cout << "The value of marks[1] is " << *(w + 1) <<endl;
+    cout << "The value of marks[2] is " << *(w + 2) <<endl;
+    cout << "The value of marks[3] is " << *(w + 3) <<endl;
     return 0;
 }
