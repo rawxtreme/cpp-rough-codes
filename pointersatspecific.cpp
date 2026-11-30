@@ -6,11 +6,11 @@ using namespace std;
 int main() {
     int age = 16;
 
-int* ptr = &age;
+int* new_ptr = &age;
 
 cout << age << endl;
-cout << ptr << endl;
-cout << *ptr << endl;
+cout << new_ptr << endl;
+cout << *new_ptr << endl;
 cout << &age << endl;
     return 0;
-}
+}`
