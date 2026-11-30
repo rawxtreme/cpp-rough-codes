@@ -14,8 +14,8 @@ switch (age)
     cout <<"You are 18"<<endl;
     break;
     
- case 10:
-    cout << "You are 10" <<endl;
+ case 11:
+    cout << "You are 11" <<endl;
     break;
 
  default:
