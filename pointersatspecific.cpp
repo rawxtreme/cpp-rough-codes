@@ -13,4 +13,4 @@ cout << new_ptr << endl;
 cout << *new_ptr << endl;
 cout << &age << endl;
     return 0;
-}`
+}
