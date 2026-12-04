@@ -45,7 +45,7 @@ int main() {
 
             if (amount > 0 && amount <= balance) {
                 balance -= amount;
-                cout << "Withdrawal successful !";
+                cout << "Withdrawal successful!";
                 cout << "\nRemaining Balance: Rs. " << balance;
             } else {
                 cout << "Invalid amount or insufficient balance!";
