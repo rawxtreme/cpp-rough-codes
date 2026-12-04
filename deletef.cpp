@@ -53,7 +53,7 @@ int main() {
             break;
 
         case 4:
-            cout << "\nThank you for banking with us !";
+            cout << "\nThank you for banking with us!";
             break;
 
         default:
