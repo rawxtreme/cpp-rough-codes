@@ -12,7 +12,7 @@ char favChar;
 };  // use using k1 = studnets; to define struct students as k1 only after data types is declared 
 
 int main() {
-students aditya; //we can write struct as well but c++ is smart enough to understand
+students aditya;   //we can write struct as well but c++ is smart enough to understand
 
 //we can write typedef as well to define the type aliad typedef before struct in starting 
 
