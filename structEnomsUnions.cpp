@@ -14,7 +14,7 @@ char favChar;
 int main() {
 students aditya; //we can write struct as well but c++ is smart enough to understand
 
-//we can write typedef as well to define the type aliad typedef before struct in starting 
+//we can write typedef as well to define the type aliad typedef before struct in starting
 
 struct students arpit;
    aditya.num =1;
