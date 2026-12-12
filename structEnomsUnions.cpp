@@ -9,7 +9,7 @@ string name;
 int num;
 char favChar;
 
-};  // use using k1 = studnets; to define struct students as k1 only after data types is declared 
+};  // use "using k1 = studnets;" to define struct students as k1 only after data types is declared 
 
 int main() {
 students aditya; //we can write struct as well but c++ is smart enough to understand
