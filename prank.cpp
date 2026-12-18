@@ -21,7 +21,7 @@ int main() {
     int centerX = 600, centerY = 400, radius = 150;
     for (double angle = 0; angle < 6.28 * 2; angle += 0.1) { // 2 full loops
         int x = centerX + radius * cos(angle);
-        int y = centerY + radius * sin(angle);
+        int y = centerY + radius * sin(angle); 
         SetCursorPos(x, y); // Physically moves the cursor
         Sleep(15);          // Controls speed
     }
