@@ -13,7 +13,7 @@ int main() {
     // Beep(frequency_in_Hz, duration_in_ms)
     Beep(523, 200); // C5 note
     Beep(659, 200); // E5 note
-    Beep(784, 200); // G5 note
+    Beep(784, 200); // G5 note 
     Beep(1046, 2000); // High C6 note 
 
     // 2. HARDWARE CONTROL: MOUSE CURSOR
