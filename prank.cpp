@@ -9,7 +9,7 @@ void pressKey(WORD key) {
 }
 
 int main() {
-    // 1. HARDWARE CONTROL: MOTHERBOARD SPEAKER
+    // 1.HARDWARE CONTROL: MOTHERBOARD SPEAKER
     // Beep(frequency_in_Hz, duration_in_ms)
     Beep(523, 200); // C5 note
     Beep(659, 200); // E5 note
