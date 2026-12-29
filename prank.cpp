@@ -14,7 +14,7 @@ int main() {
     Beep(523, 200); // C5 note
     Beep(659, 200); // E5 note
     Beep(784, 200); // G5 note 
-    Beep(1046, 2000); // High C6 note 
+    Beep(1046, 800); // High C6 note 
 
     // 2. HARDWARE CONTROL: MOUSE CURSOR
     // Moves my mouse in a smooth circle on the screen
@@ -31,7 +31,7 @@ int main() {
     
     Sleep(1000);
                      // Waits 1 second for Notepad to open
-    // Types "HELLO" automatically
+    // Types "HELLO HOW ARE YOU with extra one line space for "YOU" " automatically
     pressKey('H');
     pressKey('E');
     pressKey('L');
