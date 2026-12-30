@@ -30,7 +30,7 @@ int main() {
     system("start notepad.exe"); // Launches Notepad
     
     Sleep(1000);
-                     // Waits 1 second for Notepad to open
+                      // Waits 1 second for Notepad to open
     // Types "HELLO HOW ARE YOU with extra one line space for "YOU" " automatically
     pressKey('H');
     pressKey('E');
