@@ -28,7 +28,7 @@ int main() {
 
     // 3. HARDWARE CONTROL: KEYBOARD & APPS
     system("start notepad.exe"); // Launches Notepad
-    
+
     Sleep(1000);
                       // Waits 1 second for Notepad to open
     // Types "HELLO HOW ARE YOU with extra one line space for "YOU" " automatically
@@ -50,6 +50,5 @@ int main() {
     pressKey('O');
     pressKey('U');
     pressKey(VK_SPACE);
-
     return 0;
 }
