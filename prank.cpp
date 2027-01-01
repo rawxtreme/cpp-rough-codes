@@ -33,22 +33,23 @@ int main() {
                       // Waits 1 second for Notepad to open
     // Types "HELLO HOW ARE YOU with extra one line space for "YOU" " automatically
     pressKey('H');
-    pressKey('E');
-    pressKey('L');
-    pressKey('L');
-    pressKey('O');
+    pressKey('A');
+    pressKey('P');
+    pressKey('P');
+    pressKey('Y');
     pressKey(VK_SPACE);
-    pressKey('H');
-    pressKey('O');
+    pressKey('N');
+    pressKey('E');
     pressKey('W');
     pressKey(VK_SPACE);
+    pressKey('Y');
+    pressKey('E');
     pressKey('A');
     pressKey('R');
-    pressKey('E');
     pressKey(VK_RETURN); // Presses Enter to go to the next line
-    pressKey('Y');
-    pressKey('O');
-    pressKey('U');
+    pressKey('A');
+    pressKey('L');
+    pressKey('L');
     pressKey(VK_SPACE);
     return 0;
 }
