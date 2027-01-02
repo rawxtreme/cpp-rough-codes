@@ -1,0 +1,1 @@
+This repo is all about C++ rough codes i am practising on. Nothing new u will find here so ignore it!
